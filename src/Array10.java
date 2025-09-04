@@ -22,7 +22,7 @@ public class Array10
             // TODO PROGRAMA É EXUTADO AQUI DENTRO
             public static void main(String[] args) {
 
-                System.out.println(isPalindromial("A torre da derrota")); // true
+                System.out.println(isPalindromial("A torre da derrota"));
                 System.out.println(isPalindromial("ovo")); // true
                 System.out.println(isPalindromial("Hoje")); // false
                 System.out.println(isPalindromial("momo")); // false
